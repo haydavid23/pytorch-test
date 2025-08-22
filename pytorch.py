@@ -8,6 +8,7 @@ import torch.optim  as optiom
 import numpy as np
 import matplotlib.pyplot as plt
 
+
 # #2D Tensor
 # X = np.array([x for x in range(100)])
 
